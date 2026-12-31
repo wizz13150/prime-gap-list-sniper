@@ -39,9 +39,6 @@ Version 10, from a fresh folder:
 - 1920 bits: 141 000 tests/s, 70 gaps of merit 22+ in 4 minutes.
 - 4608 bits: 13 900 tests/s, 10 gaps of merit 22+ in 7 minutes, first after 90 seconds.
 
-Best merits found so far: **34.33 at 1920 bits** (gap 45662) and **31.17 at 4608 bits** (gap 99534).
-The world record is 42.73: that is the target.
-
 ## How it works
 
 - The search centre is `A * P# / d`, in a CRT class chosen so that small primes already remove most candidates.
