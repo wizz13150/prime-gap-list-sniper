@@ -58,12 +58,20 @@ The world record is 42.73: that is the target.
 - `scripts/` — the hunt driver, the CRT profile generator and the pinned CRT zones for high merits.
 - `src/cuda/` — GPU sieve and primality kernels. `src/hors-chaine/` — host side (off-chain hunt, verification).
 - `src/cgbn/` — NVIDIA CGBN big-number library (its own licence inside).
+- `build/build.py` — builds the engine from these sources (see `BUILD.md`).
+- `licenses/` — full texts of the licences of the project and of the bundled libraries.
 
 ## Licence
 
-GPL-3.0 (see `LICENSE`), as the GapMiner code it derives from. CGBN keeps its NVIDIA licence.
+GPL-3.0 (see `LICENSE`), as the GapMiner code the engine derives from. The libraries bundled in the release
+(CGBN, GMP, winpthreads, Python, Microsoft C++ runtime) keep their own licences: see `THIRD-PARTY-NOTICES.md`.
 
-## Credits
+## Credits and inspiration
 
-Built for the [Prime Gap Network](https://github.com/wizz13150/prime-gap-network) project, with ideas discussed
-with benxy031 (no code copied) and the work of the prime gap community behind the Prime Gap List.
+- **BEACON** by M. Vojvoda — https://github.com/djuk8/beacon. Reading BEACON and its paper shaped how the Sniper
+  chooses which search windows deserve a full test. Ideas only: no BEACON code is included.
+- **Gap_miner_v2** by benxy031 — https://github.com/benxy031/Gap_miner_v2. Its code and results were studied and
+  ideas discussed with its author, then re-implemented here. Ideas only: no code copied.
+- **GapMiner** by the Gapcoin developers, the base of the engine.
+- The **Prime Gap List** (https://primegaps.cloudygo.com) and the prime gap community.
+- Built for the [Prime Gap Network](https://github.com/wizz13150/prime-gap-network) project.
